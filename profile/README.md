@@ -7,22 +7,34 @@
 <h1 align="center">MetaCall</h1>
 
 <p align="center">
-  <strong>From DevOps to NoOps automatically.</strong><br>
-  Push your code to generate APIs and deploy Polyglot Applications in the Cloud. 👨‍💻
+  Deploy polyglot applications as APIs without managing infrastructure.
 </p>
 
 <p align="center">
-  <a href="https://metacall.io"><b>🌐 Website</b></a> &nbsp;•&nbsp;
-  <a href="https://github.com/metacall/core"><b>⚙️ Core</b></a> &nbsp;•&nbsp;
-  <a href="https://github.com/metacall/examples"><b>📚 Examples</b></a> &nbsp;•&nbsp;
-  <a href="https://github.com/sponsors/metacall"><b>💖 Sponsor</b></a>
+  <a href="https://metacall.io">Website</a> •
+  <a href="https://github.com/metacall/core">Core</a> •
+  <a href="https://github.com/metacall/examples">Examples</a> •
+  <a href="https://github.com/sponsors/metacall">Sponsor</a>
 </p>
 
 <br>
 
-## 💬 Join Our Community
+## What it does
 
-> We strive to make MetaCall simple, frictionless and the best experience for developers of all kinds. Everything we have achieved so far would not have been possible without the constant feedback from our community.
+MetaCall lets you call functions across languages (Python, Node.js, Ruby, C#, and more) in the same process, and deploy them as APIs with a single push. No separate microservice per language, no manual container orchestration for each runtime.
+
+See the [examples repo](https://github.com/metacall/examples) for working demos across language combinations.
+
+## Repositories
+
+| Repository | Description |
+| --- | --- |
+| [Core](https://github.com/metacall/core) | The polyglot runtime. |
+| [Deploy](https://github.com/metacall/deploy) | CLI for deploying to the MetaCall FaaS platform. |
+| [Examples](https://github.com/metacall/examples) | Example use cases and deployments. |
+| [FaaS](https://github.com/metacall/faas) | The FaaS platform. |
+
+## Community
 
 <p align="center">
   <a href="https://t.me/joinchat/BMSVbBatp0Vi4s5l4VgUgg"><img src="https://img.shields.io/badge/Telegram-Join-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
@@ -33,18 +45,7 @@
 
 <br>
 
-## 📦 Main Repositories
-
-| Repository | Description |
-| :--- | :--- |
-| ⚙️ [**Core**](https://github.com/metacall/core) | The ultimate polyglot programming experience. |
-| 🚀 [**Deploy**](https://github.com/metacall/deploy) | Tool for deploying into the MetaCall FaaS platform. |
-| 📚 [**Examples**](https://github.com/metacall/examples) | A collection of use cases and examples to deploy in MetaCall. |
-| ☁️ [**FaaS**](https://github.com/metacall/faas) | The FaaS platform for MetaCall. |
-
-<br>
-
-## 💖 Sponsor MetaCall
+## Sponsor MetaCall
 
 MetaCall is open source and built by a small team. If it helps you or your company, consider sponsoring us. Your support goes directly into maintaining the project, adding new languages and runtimes, and improving the developer experience for everyone.
 
@@ -59,10 +60,4 @@ MetaCall is open source and built by a small team. If it helps you or your compa
 
 <p align="center">
   <sub>Companies interested in larger sponsorships or partnerships can reach us through <a href="https://metacall.io">metacall.io</a>.</sub>
-</p>
-
-<br>
-
-<p align="center">
-  <sub>Made with ❤️ by the MetaCall team and contributors.</sub>
 </p>
